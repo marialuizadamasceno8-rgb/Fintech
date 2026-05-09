@@ -7,7 +7,7 @@ header{
     background-color: var(--color-secundary);
     padding: 46px;
     width: 1280px 132px;
-    border-bottom: 2px solid var(--color-secundary);
+    border-bottom: 2px solid var(--color-primary);
 
 }
 
@@ -36,5 +36,21 @@ header{
     border-radius: 10px;
     padding: 10px 20px;
     font-weight: var(--font-weight-button);
+}
+
+main{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: var(--color-secundary);
+
+}
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
 }
 
